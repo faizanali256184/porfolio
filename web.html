@@ -4,231 +4,482 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CloudNova | Cloud Computing Solutions</title>
 
-    <!-- Connect CSS -->
-    <link rel="stylesheet" href="style.css">
+    <title>Nexora Cloud | Next Generation Cloud Technology</title>
 
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Navigation Bar -->
-    <header>
+    <!-- NAVIGATION -->
+    <header class="header">
         <nav class="navbar">
-            <div class="logo">Cloud<span>Nova.</span></div>
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">✦</span>
+                NEXORA<span class="logo-highlight">.</span>
+            </a>
 
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#services">Solutions</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#pipeline">Pipeline</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#pipeline">Technology</a></li>
             </ul>
 
-            <a href="#contact" class="nav-button">Get Started</a>
+            <a href="#contact" class="nav-button">
+                Let's Talk <span>↗</span>
+            </a>
+
         </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="tagline">WELCOME TO THE FUTURE OF TECHNOLOGY</p>
 
-            <h1>Power Your Business<br>
-                With <span>Cloud Technology</span>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <div class="hero-label">
+                <span class="pulse"></span>
+                THE FUTURE IS BUILT IN THE CLOUD
+            </div>
+
+            <h1>
+                Build Beyond<br>
+                <span>Limits.</span> Think Beyond<br>
+                The Ordinary.
             </h1>
 
             <p class="hero-description">
-                Experience faster deployment, secure infrastructure,
-                and unlimited possibilities with modern cloud computing.
+                Discover the power of next-generation cloud computing.
+                Build, deploy, and scale your digital world with
+                intelligent cloud technology.
             </p>
 
             <div class="hero-buttons">
-                <a href="#services" class="primary-button">Explore Services</a>
-                <a href="#about" class="secondary-button">Learn More</a>
+
+                <a href="#services" class="btn-primary">
+                    Explore Solutions <span>→</span>
+                </a>
+
+                <a href="#about" class="btn-outline">
+                    Discover Nexora
+                </a>
+
+            </div>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>99.9%</h3>
+                    <p>Cloud Reliability</p>
+                </div>
+
+                <div>
+                    <h3>24/7</h3>
+                    <p>Global Availability</p>
+                </div>
+
+                <div>
+                    <h3>∞</h3>
+                    <p>Scalable Possibilities</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-floating-card">
+            <div class="card-status">
+                <span class="green-dot"></span>
+                SYSTEM OPERATIONAL
+            </div>
+
+            <h2>Cloud Infrastructure</h2>
+
+            <p>Everything is running smoothly.</p>
+
+            <div class="progress-bar">
+                <div class="progress-fill"></div>
+            </div>
+
+            <div class="progress-info">
+                <span>Performance</span>
+                <strong>98.5%</strong>
             </div>
         </div>
+
+        <div class="scroll-indicator">
+            SCROLL TO EXPLORE ↓
+        </div>
+
     </section>
 
-    <!-- Services Section -->
-    <section class="services" id="services">
 
-        <div class="section-heading">
-            <p>OUR SERVICES</p>
-            <h2>Smart Cloud Solutions</h2>
-            <span>Everything you need to build and manage your digital future.</span>
+    <!-- TRUST SECTION -->
+    <section class="trust-section">
+
+        <p>POWERING THE NEXT GENERATION OF DIGITAL EXPERIENCES</p>
+
+        <div class="trust-logos">
+            <span>☁ CLOUD</span>
+            <span>⌘ DEVOPS</span>
+            <span>◈ SECURITY</span>
+            <span>◎ AUTOMATION</span>
         </div>
 
-        <div class="service-container">
+    </section>
+
+
+    <!-- SERVICES SECTION -->
+    <section class="services section-padding" id="services">
+
+        <div class="section-header">
+
+            <span class="section-tag">WHAT WE OFFER</span>
+
+            <h2>
+                Technology That<br>
+                <span>Moves You Forward.</span>
+            </h2>
+
+            <p>
+                Powerful digital solutions designed to help
+                businesses build, innovate, and grow.
+            </p>
+
+        </div>
+
+
+        <div class="service-grid">
 
             <div class="service-card">
-                <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800"
-                     alt="Cloud servers">
 
-                <div class="card-content">
-                    <h3>Cloud Hosting</h3>
-                    <p>
-                        Host your applications and websites using
-                        powerful and scalable cloud infrastructure.
-                    </p>
-                    <a href="#contact">Learn More →</a>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=900&q=85"
+                         alt="Cloud server infrastructure">
                 </div>
+
+                <div class="service-content">
+                    <span class="service-number">01 / INFRASTRUCTURE</span>
+
+                    <h3>Cloud Computing</h3>
+
+                    <p>
+                        Access flexible computing resources,
+                        powerful servers, and scalable cloud hosting.
+                    </p>
+
+                    <a href="#contact">Explore Service ↗</a>
+                </div>
+
             </div>
 
-            <div class="service-card">
-                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800"
-                     alt="Software development">
 
-                <div class="card-content">
-                    <h3>DevOps Solutions</h3>
-                    <p>
-                        Automate development, testing, and deployment
-                        through modern DevOps practices.
-                    </p>
-                    <a href="#pipeline">Learn More →</a>
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900&q=85"
+                         alt="Developer working on software">
                 </div>
+
+                <div class="service-content">
+                    <span class="service-number">02 / DEVELOPMENT</span>
+
+                    <h3>DevOps Automation</h3>
+
+                    <p>
+                        Simplify software development through
+                        automated building, testing, and deployment.
+                    </p>
+
+                    <a href="#pipeline">Explore Service ↗</a>
+                </div>
+
             </div>
 
-            <div class="service-card">
-                <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800"
-                     alt="Global digital network">
 
-                <div class="card-content">
+            <div class="service-card">
+
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&q=85"
+                         alt="Digital security technology">
+                </div>
+
+                <div class="service-content">
+                    <span class="service-number">03 / PROTECTION</span>
+
                     <h3>Cloud Security</h3>
+
                     <p>
                         Protect your digital infrastructure with
-                        reliable cloud security solutions.
+                        secure systems and modern cloud practices.
                     </p>
-                    <a href="#contact">Learn More →</a>
+
+                    <a href="#contact">Explore Service ↗</a>
                 </div>
+
             </div>
 
         </div>
+
     </section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
+
+    <!-- ABOUT SECTION -->
+    <section class="about section-padding" id="about">
 
         <div class="about-image">
-            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000"
-                 alt="Modern technology">
+
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=85"
+                 alt="Global digital cloud network">
+
+            <div class="image-caption">
+                <span>✦</span>
+                CONNECTING THE DIGITAL WORLD
+            </div>
+
         </div>
+
 
         <div class="about-content">
-            <p class="small-heading">ABOUT CLOUDNOVA</p>
 
-            <h2>Transforming Ideas Into Digital Reality</h2>
+            <span class="section-tag">ABOUT NEXORA</span>
+
+            <h2>
+                Innovation Has<br>
+                No <span>Boundaries.</span>
+            </h2>
 
             <p>
-                CloudNova is a demonstration cloud technology platform
-                designed to showcase modern cloud computing solutions.
+                At Nexora, we believe technology should make
+                possibilities limitless.
 
-                We focus on cloud infrastructure, automated deployment,
-                scalability, and reliable digital services.
+                Our platform demonstrates how cloud computing,
+                automation, and modern infrastructure can transform
+                the way digital applications are developed and delivered.
             </p>
 
-            <a href="#pipeline" class="primary-button">Discover Our Pipeline</a>
-        </div>
+            <div class="about-points">
 
-    </section>
+                <div>
+                    <span>✓</span>
+                    Scalable Cloud Infrastructure
+                </div>
 
-    <!-- Pipeline Section -->
-    <section class="pipeline" id="pipeline">
+                <div>
+                    <span>✓</span>
+                    Automated Deployment
+                </div>
 
-        <div class="section-heading">
-            <p>OUR TECHNOLOGY</p>
-            <h2>How Our Cloud Pipeline Works</h2>
-            <span>From writing code to launching your website online.</span>
-        </div>
+                <div>
+                    <span>✓</span>
+                    Modern Digital Technology
+                </div>
 
-        <div class="pipeline-container">
-
-            <div class="pipeline-card">
-                <div class="pipeline-icon">01</div>
-                <h3>Code Development</h3>
-                <p>Develop your website using HTML and CSS.</p>
             </div>
 
-            <div class="pipeline-arrow">→</div>
-
-            <div class="pipeline-card">
-                <div class="pipeline-icon">02</div>
-                <h3>GitHub Repository</h3>
-                <p>Upload and manage your source code on GitHub.</p>
-            </div>
-
-            <div class="pipeline-arrow">→</div>
-
-            <div class="pipeline-card">
-                <div class="pipeline-icon">03</div>
-                <h3>CI/CD Pipeline</h3>
-                <p>Automate testing and website deployment.</p>
-            </div>
-
-            <div class="pipeline-arrow">→</div>
-
-            <div class="pipeline-card">
-                <div class="pipeline-icon">04</div>
-                <h3>Live Website</h3>
-                <p>Publish your website and make it accessible online.</p>
-            </div>
+            <a href="#pipeline" class="btn-primary">
+                Discover Our Technology →
+            </a>
 
         </div>
 
     </section>
 
-    <!-- Video Section -->
-    <section class="video-section">
+
+    <!-- PIPELINE SECTION -->
+    <section class="pipeline section-padding" id="pipeline">
+
+        <div class="section-header">
+
+            <span class="section-tag">OUR TECHNOLOGY</span>
+
+            <h2>
+                From Code To<br>
+                <span>Cloud Deployment.</span>
+            </h2>
+
+            <p>
+                A modern CI/CD pipeline makes application deployment
+                faster, smoother, and more reliable.
+            </p>
+
+        </div>
+
+
+        <div class="pipeline-grid">
+
+            <div class="pipeline-step">
+                <div class="step-number">01</div>
+                <div class="step-icon">⌨</div>
+
+                <h3>Development</h3>
+
+                <p>
+                    Create your application using HTML, CSS,
+                    and modern development technologies.
+                </p>
+            </div>
+
+
+            <div class="pipeline-step">
+                <div class="step-number">02</div>
+                <div class="step-icon">⌘</div>
+
+                <h3>GitHub</h3>
+
+                <p>
+                    Store your source code in a GitHub repository
+                    and manage project versions.
+                </p>
+            </div>
+
+
+            <div class="pipeline-step">
+                <div class="step-number">03</div>
+                <div class="step-icon">⚙</div>
+
+                <h3>CI/CD Automation</h3>
+
+                <p>
+                    Automatically run configured checks and
+                    deployment workflows using GitHub Actions.
+                </p>
+            </div>
+
+
+            <div class="pipeline-step">
+                <div class="step-number">04</div>
+                <div class="step-icon">☁</div>
+
+                <h3>Cloud Hosting</h3>
+
+                <p>
+                    Publish your application using cloud hosting
+                    and make it accessible worldwide.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="pipeline-bottom">
+            <span class="pulse"></span>
+            CODE. BUILD. TEST. DEPLOY. REPEAT.
+        </div>
+
+    </section>
+
+
+    <!-- TECHNOLOGY VIDEO SECTION -->
+    <section class="video-section section-padding">
 
         <div class="video-content">
-            <p class="small-heading">DISCOVER CLOUD TECHNOLOGY</p>
-            <h2>The Future Is In The Cloud</h2>
+
+            <span class="section-tag">EXPLORE THE CLOUD</span>
+
+            <h2>
+                The Digital World<br>
+                Is <span>Changing.</span>
+            </h2>
+
             <p>
-                Cloud computing makes modern applications more flexible,
-                scalable, and accessible.
+                Cloud computing is changing how applications
+                are built, managed, and delivered.
+                Discover the technology behind the future.
             </p>
+
+            <a href="#contact" class="btn-primary">
+                Start Your Journey →
+            </a>
+
         </div>
 
-        <div class="video-box">
+
+        <div class="video-container">
+
             <iframe
                 src="https://www.youtube.com/embed/M988_fsOSWo"
-                title="Cloud computing introduction"
+                title="Cloud computing technology"
+                loading="lazy"
                 allowfullscreen>
             </iframe>
+
+            <div class="video-label">
+                <span class="pulse"></span>
+                CLOUD TECHNOLOGY OVERVIEW
+            </div>
+
         </div>
 
     </section>
 
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
 
-        <p class="small-heading">LET'S BUILD SOMETHING GREAT</p>
+    <!-- CONTACT SECTION -->
+    <section class="contact section-padding" id="contact">
 
-        <h2>Ready To Move Your Ideas<br>Into The Cloud?</h2>
+        <div class="contact-box">
 
-        <p>
-            Start your digital journey with modern cloud computing
-            and automated deployment.
-        </p>
+            <span class="section-tag">YOUR NEXT STEP STARTS HERE</span>
 
-        <a href="mailto:info@cloudnova.example" class="primary-button">
-            Contact Us
-        </a>
+            <h2>
+                Ready To Build<br>
+                <span>Something Extraordinary?</span>
+            </h2>
+
+            <p>
+                Explore the possibilities of cloud computing
+                and take your digital ideas to the next level.
+            </p>
+
+            <a href="mailto:info@nexora.example" class="btn-primary">
+                Get In Touch ↗
+            </a>
+
+        </div>
 
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <h2>Cloud<span>Nova.</span></h2>
 
-        <p>
-            © 2026 CloudNova. Demo Website for Cloud Computing Project.
-        </p>
+    <!-- FOOTER -->
+    <footer class="footer">
 
-        <a href="#home">Back to Top ↑</a>
+        <div class="footer-top">
+
+            <a href="#home" class="logo">
+                <span class="logo-symbol">✦</span>
+                NEXORA<span class="logo-highlight">.</span>
+            </a>
+
+            <p>
+                Building a smarter digital future through
+                modern cloud technology.
+            </p>
+
+            <a href="#home" class="back-top">Back To Top ↑</a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 Nexora Cloud. Educational Demo Website.</p>
+
+            <p>Designed for Cloud Computing & DevOps.</p>
+
+        </div>
+
     </footer>
 
 </body>
